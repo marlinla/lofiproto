@@ -1,0 +1,17 @@
+{
+  "name": "media-player-deck-builder",
+  "version": "1.0.0",
+  "private": true,
+  "description": "pptxgenjs project that builds the redesigned Media Player Application walkthrough deck",
+  "main": "build.js",
+  "scripts": {
+    "build": "node build.js"
+  },
+  "dependencies": {
+    "pptxgenjs": "*",
+    "react": "*",
+    "react-dom": "*",
+    "react-icons": "*",
+    "sharp": "*"
+  }
+}
